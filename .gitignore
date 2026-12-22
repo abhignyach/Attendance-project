@@ -1,0 +1,32 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.python-version
+
+# Local database, settings, and reports
+dataset/*.db
+dataset/*.sqlite
+dataset/*.sqlite3
+dataset/settings.json
+attendance_reports/*.csv
+
+# Private admin credentials and encryption key
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# Downloaded biometric models and temporary downloads
+models/*.onnx
+models/.*.part
+
+# Test/build/editor artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+*.log
